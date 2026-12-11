@@ -1,5 +1,7 @@
 # 🎬 CineVerse — OTT Streaming Platform
 
+### 🔗 Live preview: **https://govulagouthamreddy.github.io/cineverse/**
+
 > A Netflix/Amazon Prime-inspired streaming platform built for college project demonstration.
 > Features a dark cinematic UI with multiple technologies integrated into just **8 files**.
 
@@ -188,4 +190,12 @@ This project demonstrates knowledge of:
 ---
 
 *CineVerse — Stream Everything. Miss Nothing.*
-*Built as a college demonstration project | 2024*
+*Built as a college demonstration project*
+
+---
+
+## 👤 Author
+
+**Govula Goutham Reddy** — B.Tech CSE, SR University
+
+[GitHub](https://github.com/govulagouthamreddy) · [LinkedIn](https://www.linkedin.com/in/govulagouthamreddy)
